@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Kumar",
+    "phone": "9500951091",
+    "message": "Hi Mr Kumar",
+    "sent": true,
+    "screenshot": "C:\\Users\\Sumathi\\GENAI-COURSE\\Grade System\\playwright-whatsapp-bot\\screenshots\\Kumar_20260722_230757.png",
+    "last_messages": [
+      "Hi Mr Kumar"
+    ],
+    "error": null,
+    "timestamp": "2026-07-22T23:07:38.807588"
+  }
+]
